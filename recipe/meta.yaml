@@ -3,7 +3,7 @@
 
 package:
   name: r-httpuv
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d18506e13546b8bcd022446bb8344434cc786c2bbe8b3152909e1da42c1d6273
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
